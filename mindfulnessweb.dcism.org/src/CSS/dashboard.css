@@ -1,0 +1,84 @@
+
+        .header {
+            background: white;
+            padding: 15px 30px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+        .navbar-nav .nav-link {
+            font-weight: 600;
+            color: #333 !important;
+            margin-left: 15px;
+        }
+        .card {
+            background-color: #FFF4EC;
+            border: 1px solid #FFCCB0;
+        }
+        h3, h5 {
+            font-size: 150%;
+            color: #D47456;
+        }
+        .table thead {
+            background-color: #FFD6BD;
+            color: #8A3F27;
+        }
+        .btn-outline-danger {
+            border-color: #E67A59;
+            color: #E67A59;
+        }
+        .btn-outline-danger:hover {
+            background-color: #E67A59;
+            color: white;
+        }
+        .table-striped > tbody > tr:nth-of-type(odd) {
+            background-color: #FFF0E6 !important;
+        }
+        .text-muted {
+            color: #B67356 !important;
+        }
+    body {
+        background-image: url('/assets/BG_1.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+        font-family: 'Segoe UI', sans-serif;
+    }
+    .card-peach {
+        background-image: url('/assets/Board.png');
+        background-size: contain;
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+        color: #000000;
+        padding: 30px;
+        text-align: center;
+        justify-content: center;
+        font-family: cursive;
+        font-size: 100%;
+    }
+    .card-peach h3, .card-peach h5 {
+        font-weight: bold;
+    }
+    /* Header text in black */
+    .navbar .nav-link {
+        color: #000 !important;
+        font-weight: 500;
+    }
+    .navbar-brand {
+        color: #000 !important;
+        font-weight: bold;
+    }
+    ul.exercise-list {
+        text-align: left;
+        padding-left: 20px;
+        margin-top: 10px;
+        list-style: none;
+    }
+    ul.exercise-list li {
+        margin-bottom: 12px;
+        padding: 8px 10px;
+        background-color: rgba(255,255,255,0.2);
+        border-radius: 6px;
+        transition: background-color 0.3s;
+        cursor: pointer;
+    }
+    ul.exercise-list li:hover {
+        background-color: rgba(255,255,255,0.35);
+    }

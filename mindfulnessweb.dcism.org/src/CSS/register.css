@@ -1,0 +1,16 @@
+
+        .btn-peach {
+            background-image: url('/assets/BG_1.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            border: none !important;
+            color: white !important;
+            padding: 12px;
+            font-size: 1rem;
+            border-radius: 6px;
+            width: 100%;
+            display: block;
+        }
+        .btn-peach:hover {
+            background-color: #e98a6f !important;
+        }
